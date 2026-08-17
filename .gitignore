@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data
+*.xlsx
+
+# Notebook
+*.ipynb
+
+# Plots
+*.png
+
+# Results
+*.csv
